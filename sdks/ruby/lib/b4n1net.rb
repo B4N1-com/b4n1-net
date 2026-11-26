@@ -21,9 +21,11 @@ module B4n1Net
   BINARIES = {
     ["linux", "x86_64"] => "b4n1net-linux-amd64",
     ["linux", "aarch64"] => "b4n1net-linux-arm64",
+    ["linux", "i686"] => "b4n1net-linux-ia32",
     ["darwin", "x86_64"] => "b4n1net-macos-x64",
     ["darwin", "arm64"] => "b4n1net-macos-arm64",
-    ["mingw32", "x86_64"] => "b4n1net-windows-amd64.exe"
+    ["mingw32", "x86_64"] => "b4n1net-windows-amd64.exe",
+    ["mingw32", "i686"] => "b4n1net-windows-ia32.exe"
   }.freeze
 
   # Absolute path of the engine, or nil when this platform is not bundled.

@@ -15,6 +15,8 @@ _PLATFORM_BINARIES = {
     ("darwin", "x86_64"): "b4n1net-macos-x64",
     ("darwin", "arm64"): "b4n1net-macos-arm64",
     ("windows", "AMD64"): "b4n1net-windows-amd64.exe",
+    ("windows", "x86"): "b4n1net-windows-ia32.exe",
+    ("windows", "i686"): "b4n1net-windows-ia32.exe",
 }
 
 

@@ -18,7 +18,7 @@ namespace B4n1Net;
 public sealed class NetClient
 {
     /// <summary>SDK version; it tracks the engine release.</summary>
-    public const string SdkVersion = "0.4.3";
+    public const string SdkVersion = "0.4.4";
 
     private readonly string _binary;
 
@@ -38,16 +38,21 @@ public sealed class NetClient
             return overridePath;
         }
 
+        var arch = RuntimeInformation.ProcessArchitecture;
         var name = RuntimeInformation.IsOSPlatform(OSPlatform.Linux)
-            ? (RuntimeInformation.ProcessArchitecture == Architecture.Arm64
+            ? (arch == Architecture.Arm64
                 ? "b4n1net-linux-arm64"
-                : "b4n1net-linux-amd64")
+                : arch == Architecture.X86
+                    ? "b4n1net-linux-ia32"
+                    : "b4n1net-linux-amd64")
             : RuntimeInformation.IsOSPlatform(OSPlatform.OSX)
-                ? (RuntimeInformation.ProcessArchitecture == Architecture.Arm64
+                ? (arch == Architecture.Arm64
                     ? "b4n1net-macos-arm64"
                     : "b4n1net-macos-x64")
                 : RuntimeInformation.IsOSPlatform(OSPlatform.Windows)
-                    ? "b4n1net-windows-amd64.exe"
+                    ? (arch == Architecture.X86
+                        ? "b4n1net-windows-ia32.exe"
+                        : "b4n1net-windows-amd64.exe")
                     : null;
         if (name == null)
         {

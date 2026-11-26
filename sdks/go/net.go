@@ -22,14 +22,16 @@ import (
 )
 
 // Version is the SDK version; it tracks the engine release.
-const Version = "0.4.3"
+const Version = "0.4.4"
 
 var binaries = map[string]string{
 	"linux/amd64":   "b4n1net-linux-amd64",
 	"linux/arm64":   "b4n1net-linux-arm64",
+	"linux/386":     "b4n1net-linux-ia32",
 	"darwin/amd64":  "b4n1net-macos-x64",
 	"darwin/arm64":  "b4n1net-macos-arm64",
 	"windows/amd64": "b4n1net-windows-amd64.exe",
+	"windows/386":   "b4n1net-windows-ia32.exe",
 }
 
 // ErrNoEngine means the platform is not bundled and no override was given.

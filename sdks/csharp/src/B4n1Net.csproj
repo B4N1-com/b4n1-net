@@ -17,7 +17,9 @@
     <None Include="../BUSL-1.1.txt" Pack="true" PackagePath="/" />
     <None Include="../EULA.txt" Pack="true" PackagePath="/" />
     <None Include="../README.md" Pack="true" PackagePath="/" />
-    <None Include="../bin/b4n1net-linux-amd64" Pack="true" PackagePath="bin/" />
+    <!-- Every bundled engine, not just the build host's: the package declares
+         five platforms, so shipping one left four of them broken. -->
+    <None Include="../bin/*" Pack="true" PackagePath="bin/" />
   </ItemGroup>
 
 </Project>

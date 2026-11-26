@@ -17,7 +17,7 @@ package com.b4n1.net;
 public final class NetClient {
 
     /** SDK version; it tracks the engine release. */
-    public static final String SDK_VERSION = "0.4.3";
+    public static final String SDK_VERSION = "0.4.4";
 
     private final String binary;
 
@@ -45,11 +45,19 @@ public final class NetClient {
         String arch = System.getProperty("os.arch", "");
         String name;
         if (os.contains("linux")) {
-            name = arch.equals("aarch64") ? "b4n1net-linux-arm64" : "b4n1net-linux-amd64";
+            if (arch.equals("aarch64")) {
+                name = "b4n1net-linux-arm64";
+            } else if (arch.equals("x86") || arch.equals("i386") || arch.equals("i686")) {
+                name = "b4n1net-linux-ia32";
+            } else {
+                name = "b4n1net-linux-amd64";
+            }
         } else if (os.contains("mac")) {
             name = arch.equals("aarch64") ? "b4n1net-macos-arm64" : "b4n1net-macos-x64";
         } else if (os.contains("win")) {
-            name = "b4n1net-windows-amd64.exe";
+            name = (arch.equals("x86") || arch.equals("i386") || arch.equals("i686"))
+                    ? "b4n1net-windows-ia32.exe"
+                    : "b4n1net-windows-amd64.exe";
         } else {
             return null;
         }

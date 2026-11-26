@@ -18,9 +18,11 @@ const path = require('node:path');
 const BINARIES = {
   'linux-x64': 'b4n1net-linux-amd64',
   'linux-arm64': 'b4n1net-linux-arm64',
+  'linux-ia32': 'b4n1net-linux-ia32',
   'darwin-x64': 'b4n1net-macos-x64',
   'darwin-arm64': 'b4n1net-macos-arm64',
   'win32-x64': 'b4n1net-windows-amd64.exe',
+  'win32-ia32': 'b4n1net-windows-ia32.exe',
 };
 
 function platformBinaryName() {
@@ -103,4 +105,4 @@ class NetClient {
   stop(json = false) { return run(json ? ['stop', '--json'] : ['stop']); }
 }
 
-module.exports = { NetClient, getBinary, run, SDK_VERSION: "0.4.3" };
+module.exports = { NetClient, getBinary, run, SDK_VERSION: "0.4.4" };

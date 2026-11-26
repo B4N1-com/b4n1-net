@@ -20,13 +20,16 @@ namespace B4n1Net;
 
 final class Client
 {
-    public const SDK_VERSION = '0.4.3';
+    public const SDK_VERSION = '0.4.4';
 
     private const BINARIES = [
         'Linux-x86_64' => 'b4n1net-linux-amd64',
         'Linux-aarch64' => 'b4n1net-linux-arm64',
+        'Linux-i686' => 'b4n1net-linux-ia32',
         'Darwin-x86_64' => 'b4n1net-macos-x64',
         'Darwin-arm64' => 'b4n1net-macos-arm64',
+        'Windows-i686' => 'b4n1net-windows-ia32.exe',
+        'Windows-i586' => 'b4n1net-windows-ia32.exe',
     ];
 
     private string $binary;
