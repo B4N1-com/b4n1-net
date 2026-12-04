@@ -1,0 +1,11 @@
+{
+  "crate": "b4n1-net",
+  "version": "0.4.6",
+  "platform": "macos-x64",
+  "triple": "x86_64-apple-darwin",
+  "sha256": "4270205e541610ead990be9d8539ee35ffbb86bd3c0192455dd5165e75b7abb1",
+  "source_commit": "3c8e873e874186e41a22461f263a40f42440dc93",
+  "build_host": "vmi1309519-x86_64",
+  "built_at": "2026-12-03T12:56:22+01:00",
+  "builder": "sdks/scripts/build-platform.sh"
+}
