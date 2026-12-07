@@ -5,7 +5,7 @@
     <ImplicitUsings>disable</ImplicitUsings>
     <Nullable>enable</Nullable>
     <PackageId>B4n1Net</PackageId>
-    <Version>0.4.6</Version>
+    <Version>0.4.7</Version>
     <Authors>Bani Montoya</Authors>
     <Description>Sovereign transport: sealed UDP frames with HMAC, AEAD and acknowledgements.</Description>
     <PackageLicenseFile>BUSL-1.1.txt</PackageLicenseFile>
@@ -20,6 +20,11 @@
     <!-- Every bundled engine, not just the build host's: the package declares
          five platforms, so shipping one left four of them broken. -->
     <None Include="../bin/*" Pack="true" PackagePath="bin/" />
+    <!-- Sin este targets el nupkg lleva el motor y el consumidor no lo recibe:
+         ResolveBinary() busca en AppContext.BaseDirectory/bin y ahí no había
+         nada (medido por el install smoke, 2026-12-05). -->
+    <None Include="../msbuild/B4n1Net.targets" Pack="true" PackagePath="build/" />
+    <None Include="../msbuild/B4n1Net.targets" Pack="true" PackagePath="buildTransitive/" />
   </ItemGroup>
 
 </Project>

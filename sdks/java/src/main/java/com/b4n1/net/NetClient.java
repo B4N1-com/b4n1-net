@@ -62,8 +62,33 @@ public final class NetClient {
             return null;
         }
 
-        java.io.File bundled = new java.io.File(System.getProperty("user.dir"), "bin/" + name);
-        return bundled.canExecute() ? bundled.getAbsolutePath() : null;
+        java.io.File bundled = extractBundled(name);
+        return bundled == null ? null : bundled.getAbsolutePath();
+    }
+
+    /**
+     * Materialise the engine that travels inside the jar.
+     *
+     * <p>{@code user.dir} is the caller's directory, not the package's, so a
+     * consumer started anywhere else found no engine (measured by the install
+     * smoke: <em>engine not found</em> with the binary sitting in the jar).
+     */
+    private static java.io.File extractBundled(String name) {
+        try (java.io.InputStream in = NetClient.class.getResourceAsStream("/bin/" + name)) {
+            if (in == null) {
+                return null;
+            }
+            java.nio.file.Path dir = java.nio.file.Files.createTempDirectory("b4n1-net-");
+            java.nio.file.Path out = dir.resolve(name);
+            java.nio.file.Files.copy(in, out, java.nio.file.StandardCopyOption.REPLACE_EXISTING);
+            java.io.File file = out.toFile();
+            file.setExecutable(true, true);
+            file.deleteOnExit();
+            dir.toFile().deleteOnExit();
+            return file.canExecute() ? file : null;
+        } catch (java.io.IOException | RuntimeException e) {
+            return null;
+        }
     }
 
     public String version() {

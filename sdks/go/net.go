@@ -52,7 +52,10 @@ func Binary() (string, error) {
 	if !ok {
 		return "", ErrNoEngine
 	}
-	// The module root is one level above this file's directory.
+	// The engine lives NEXT TO THIS PACKAGE, never next to the caller's working
+	// directory: a consumer builds its binary elsewhere, so walking up from the
+	// cwd only found `bin/` for the SDK's own tests and answered ErrNoEngine
+	// for every real user (measured by the install smoke, 2026-12-05).
 	root, err := moduleRoot()
 	if err != nil {
 		return "", err
@@ -64,13 +67,14 @@ func Binary() (string, error) {
 	return bundled, nil
 }
 
-// moduleRoot walks up from the working directory until a bin/ with the engine
-// exists, so the module works both from a checkout and from a vendored copy.
+// moduleRoot is the directory of THIS package (where go.mod and bin/ live), so
+// a consumer resolves the engine from the module it actually imported.
 func moduleRoot() (string, error) {
-	dir, err := os.Getwd()
-	if err != nil {
-		return "", err
+	_, file, _, ok := runtime.Caller(0)
+	if !ok {
+		return "", ErrNoEngine
 	}
+	dir := filepath.Dir(file)
 	for {
 		if info, err := os.Stat(filepath.Join(dir, "bin")); err == nil && info.IsDir() {
 			return dir, nil

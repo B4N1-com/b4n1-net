@@ -1,0 +1,19 @@
+<Project>
+  <!-- Los motores viajan dentro del paquete bajo `bin/`. El nombre de este
+       fichero debe ser el id del paquete (`B4n1Net`): NuGet sólo auto-importa
+       `build/<PackageId>.targets`, y con otro nombre no lo carga (medido
+       2026-12-05 en b4n1-secrets: el nupkg traía el motor y el consumidor no
+       lo recibía). -->
+  <ItemGroup Condition="Exists('$(MSBuildThisFileDirectory)../bin')">
+    <None Include="$(MSBuildThisFileDirectory)../bin/*"
+          Link="bin/%(Filename)%(Extension)"
+          CopyToOutputDirectory="PreserveNewest"
+          Visible="false" />
+  </ItemGroup>
+
+  <!-- NuGet no conserva el bit de ejecución. -->
+  <Target Name="B4n1NetMakeEngineExecutable" AfterTargets="Build"
+          Condition="'$(OS)' != 'Windows_NT' And Exists('$(TargetDir)bin')">
+    <Exec Command="chmod +x &quot;$(TargetDir)bin/&quot;* 2&gt;/dev/null || true" />
+  </Target>
+</Project>
