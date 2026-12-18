@@ -1,0 +1,36 @@
+# Release history — b4n1-net
+
+The current release is **0.4.7**. Every language package on every channel
+carries the same version and downloads the prebuilt engine for its platform on
+first use, so nothing is compiled on the client machine.
+
+## 0.4.7 — 2026-12-16
+
+- Refreshed engine and Java resolver: the binary each package fetches is the
+  version the package declares.
+- Complete SDK version bump across the seven language packages (the C# package
+  had been left behind).
+
+## 0.4.6 — 2026-12-01
+
+- Linux binaries rebuilt for 0.4.6 so the packaged engine matches the release.
+
+## 0.4.5 — 2026-11-18
+
+- Seven-language version alignment: one version number identifies the whole
+  family.
+
+## 0.4.4 — 2026-11-05
+
+- Licensing integration (community/pro tiers) and cross-built binaries for the
+  published platforms.
+
+## 0.4.3 — 2026-10-22
+
+- Bundled binaries refreshed to 0.4.3.
+
+---
+
+Versions before 0.4.3 are not listed here; the engine's own changelog in the
+product documentation covers them. What a buyer needs is what changed for them,
+not how the release was built.
