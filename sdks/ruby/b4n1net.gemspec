@@ -11,8 +11,7 @@ Gem::Specification.new do |spec|
   spec.license       = "BUSL-1.1"
   spec.required_ruby_version = ">= 3.0"
 
-  spec.files = Dir["lib/**/*.rb", "bin/*", "README.md", "LICENSE", "EULA.txt"]
-  spec.bindir = "bin"
+  spec.files = Dir["lib/**/*.rb", "README.md", "LICENSE", "EULA.txt"]
   spec.require_paths = ["lib"]
 
   spec.metadata = {

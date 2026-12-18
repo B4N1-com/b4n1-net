@@ -25,12 +25,29 @@ def _get_platform_binary_name() -> Optional[str]:
     return _PLATFORM_BINARIES.get(key)
 
 
+def _from_release() -> Optional[str]:
+    """Descarga/cachea el motor desde el release (entrega sin binario, §10m).
+
+    El paquete ya no empotra binario: `_resolve` baja el asset del tag
+    v<version>, verifica su SHA-256 contra el SHA256SUMS del mismo tag y lo
+    cachea. Devuelve None cuando no hay version declarada (el llamador sigue
+    con la busqueda legacy).
+    """
+    try:
+        from . import __version__ as _v
+        from ._resolve import resolve
+        return resolve(_v)
+    except Exception:
+        return None
+
+
 def get_b4n1net_binary() -> Optional[str]:
     """Resolve the b4n1-net binary path.
 
     Resolution order:
-    1. B4N1NET_BIN_PATH env var (exact path, wins)
-    2. Bundled binary in bin/ (matches current platform)
+    1. B4N1NET_BIN_PATH / B4N1_NET_BIN env var (exact path, wins)
+    2. Release asset cached by `_resolve` (verified against SHA256SUMS)
+    3. Bundled binary in bin/ (legacy packages)
     3. B4N1NET_BINARY env var
     4. Common install locations + PATH
     """
@@ -38,6 +55,13 @@ def get_b4n1net_binary() -> Optional[str]:
         env_path = os.environ["B4N1NET_BIN_PATH"]
         if os.path.exists(env_path) and os.access(env_path, os.X_OK):
             return env_path
+
+    # 2. el release (entrega sin binario): asset del tag v<version>, verificado
+    #    contra su SHA256SUMS y cacheado. B4N1_NET_BIN manda sobre esto porque
+    #    `resolve()` lo consulta primero.
+    resolved = _from_release()
+    if resolved and os.path.isfile(resolved) and os.access(resolved, os.X_OK):
+        return resolved
 
     bin_name = _get_platform_binary_name()
     if bin_name:

@@ -18,19 +18,11 @@ declare(strict_types=1);
 
 namespace B4n1Net;
 
+require_once __DIR__ . '/Resolver.php';
+
 final class Client
 {
-    public const SDK_VERSION = '0.4.6';
-
-    private const BINARIES = [
-        'Linux-x86_64' => 'b4n1net-linux-amd64',
-        'Linux-aarch64' => 'b4n1net-linux-arm64',
-        'Linux-i686' => 'b4n1net-linux-ia32',
-        'Darwin-x86_64' => 'b4n1net-macos-x64',
-        'Darwin-arm64' => 'b4n1net-macos-arm64',
-        'Windows-i686' => 'b4n1net-windows-ia32.exe',
-        'Windows-i586' => 'b4n1net-windows-ia32.exe',
-    ];
+    public const SDK_VERSION = '0.4.7';
 
     private string $binary;
 
@@ -46,20 +38,14 @@ final class Client
     }
 
     /** Absolute path of the engine, or null when this platform is not bundled. */
+    /**
+     * Ruta del motor: resolveBinary sale de B4N1_<CRATE>_BIN (o su alias de
+     * ruta) o del asset del release, verificado y cacheado. Sin bin/ empotrado
+     * ni adivinar por PATH: un motor que nadie verifico no se usa.
+     */
     public static function resolveBinary(): ?string
     {
-        $override = getenv('B4N1NET_BIN_PATH');
-        if ($override !== false && $override !== '' && is_executable($override)) {
-            return $override;
-        }
-
-        $key = PHP_OS_FAMILY . '-' . php_uname('m');
-        $name = self::BINARIES[$key] ?? null;
-        if ($name === null) {
-            return null;
-        }
-        $bundled = dirname(__DIR__) . '/bin/' . $name;
-        return is_executable($bundled) ? $bundled : null;
+        return Resolver::binaryPath();
     }
 
     public function version(): string { return $this->text('--version'); }

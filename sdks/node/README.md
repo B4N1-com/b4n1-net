@@ -1,6 +1,6 @@
 # b4n1-net Node SDK
 
-Sovereign transport — thin Node wrapper around the bundled `b4n1net` engine.
+Sovereign transport — thin Node wrapper around the `b4n1net` engine, fetched and verified on first use.
 
 ## Install
 

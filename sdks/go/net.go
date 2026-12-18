@@ -22,7 +22,7 @@ import (
 )
 
 // Version is the SDK version; it tracks the engine release.
-const Version = "0.4.6"
+const Version = "0.4.7"
 
 var binaries = map[string]string{
 	"linux/amd64":   "b4n1net-linux-amd64",
@@ -40,31 +40,10 @@ var ErrNoEngine = errors.New(
 )
 
 // Binary resolves the engine path: the override wins, then the bundled copy.
+// Binary resolves the engine: B4N1_NET_BIN (or B4N1NET_BIN_PATH) wins, then
+// the release asset verified by SHA-256. No bundled bin/ and no PATH guessing.
 func Binary() (string, error) {
-	if override := os.Getenv("B4N1NET_BIN_PATH"); override != "" {
-		if info, err := os.Stat(override); err == nil && !info.IsDir() {
-			return override, nil
-		}
-		return "", ErrNoEngine
-	}
-
-	name, ok := binaries[runtime.GOOS+"/"+runtime.GOARCH]
-	if !ok {
-		return "", ErrNoEngine
-	}
-	// The engine lives NEXT TO THIS PACKAGE, never next to the caller's working
-	// directory: a consumer builds its binary elsewhere, so walking up from the
-	// cwd only found `bin/` for the SDK's own tests and answered ErrNoEngine
-	// for every real user (measured by the install smoke, 2026-12-05).
-	root, err := moduleRoot()
-	if err != nil {
-		return "", err
-	}
-	bundled := filepath.Join(root, "bin", name)
-	if info, err := os.Stat(bundled); err != nil || info.IsDir() {
-		return "", ErrNoEngine
-	}
-	return bundled, nil
+	return resolveEngine()
 }
 
 // moduleRoot is the directory of THIS package (where go.mod and bin/ live), so

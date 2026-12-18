@@ -17,7 +17,7 @@ package com.b4n1.net;
 public final class NetClient {
 
     /** SDK version; it tracks the engine release. */
-    public static final String SDK_VERSION = "0.4.6";
+    public static final String SDK_VERSION = "0.4.7";
 
     private final String binary;
 
@@ -35,35 +35,13 @@ public final class NetClient {
     }
 
     /** Absolute path of the engine, or {@code null} when this platform is not bundled. */
+    /**
+     * Ruta del motor: resolveBinary sale de B4N1_&lt;CRATE&gt;_BIN (o su alias de
+     * ruta) o del asset del release, verificado y cacheado. Sin bin/
+     * empotrado ni adivinar por PATH.
+     */
     public static String resolveBinary() {
-        String override = System.getenv("B4N1NET_BIN_PATH");
-        if (override != null && !override.isEmpty() && new java.io.File(override).canExecute()) {
-            return override;
-        }
-
-        String os = System.getProperty("os.name", "").toLowerCase();
-        String arch = System.getProperty("os.arch", "");
-        String name;
-        if (os.contains("linux")) {
-            if (arch.equals("aarch64")) {
-                name = "b4n1net-linux-arm64";
-            } else if (arch.equals("x86") || arch.equals("i386") || arch.equals("i686")) {
-                name = "b4n1net-linux-ia32";
-            } else {
-                name = "b4n1net-linux-amd64";
-            }
-        } else if (os.contains("mac")) {
-            name = arch.equals("aarch64") ? "b4n1net-macos-arm64" : "b4n1net-macos-x64";
-        } else if (os.contains("win")) {
-            name = (arch.equals("x86") || arch.equals("i386") || arch.equals("i686"))
-                    ? "b4n1net-windows-ia32.exe"
-                    : "b4n1net-windows-amd64.exe";
-        } else {
-            return null;
-        }
-
-        java.io.File bundled = extractBundled(name);
-        return bundled == null ? null : bundled.getAbsolutePath();
+        return Resolver.resolve();
     }
 
     /**

@@ -1,6 +1,6 @@
 # b4n1-net Go SDK
 
-Sovereign transport — thin Go wrapper around the bundled `b4n1net` engine.
+Sovereign transport — thin Go wrapper around the `b4n1net` engine, fetched and verified on first use.
 
 ## Install
 
@@ -47,7 +47,7 @@ func main() {
 ## Override the engine
 
 ```bash
-B4N1NET_BIN_PATH=/opt/b4n1net go run .
+B4N1_NET_BIN=/opt/b4n1net go run .
 ```
 
 ## License

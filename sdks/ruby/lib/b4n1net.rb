@@ -14,6 +14,7 @@
 # Override the engine with B4N1NET_BIN_PATH.
 
 require "open3"
+require_relative "resolver"
 
 module B4n1Net
   SDK_VERSION = "0.4.7"
@@ -28,16 +29,10 @@ module B4n1Net
     ["mingw32", "i686"] => "b4n1net-windows-ia32.exe"
   }.freeze
 
-  # Absolute path of the engine, or nil when this platform is not bundled.
+  # Ruta del motor: B4N1_NET_BIN (o el alias B4N1NET_BIN_PATH) o el asset del
+  # release, verificado y cacheado. Ya no hay bin/ empotrado ni adivinar por PATH.
   def self.binary
-    override = ENV["B4N1NET_BIN_PATH"]
-    return override if override && File.executable?(override)
-
-    name = BINARIES[[RbConfig::CONFIG["host_os"].split("-").first, RbConfig::CONFIG["host_cpu"]]]
-    return nil unless name
-
-    bundled = File.expand_path(File.join(__dir__, "..", "bin", name))
-    File.executable?(bundled) ? bundled : nil
+    B4n1NetResolver.binary_path
   end
 
   class Client

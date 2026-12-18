@@ -34,12 +34,17 @@ function getBinary() {
   const override = process.env.B4N1NET_BIN_PATH;
   if (override && fs.existsSync(override)) return override;
 
-  const name = platformBinaryName();
-  if (name) {
-    const bundled = path.join(__dirname, 'bin', name);
-    if (fs.existsSync(bundled)) return bundled;
-  }
-  return null;
+  // Sin motor empotrado: se resuelve del release del crate y se cachea (el
+  // paquete es el SDK, no el binario). `run()` es sincrono, asi que la
+  // descarga corre en un hijo que ejecuta el resolver asincrono y devuelve la
+  // ruta por stdout; si falla, el mensaje tipado viaja en stderr.
+  const { execFileSync } = require('node:child_process');
+  const resolver = path.join(__dirname, 'lib', 'resolver.js');
+  const script =
+    `require(${JSON.stringify(resolver)}).resolve()` +
+    `.then((p) => process.stdout.write(p))` +
+    `.catch((e) => { process.stderr.write(String(e.message || e)); process.exit(1); });`;
+  return execFileSync(process.execPath, ['-e', script], { encoding: 'utf8' }).trim();
 }
 
 /** Run the engine and return { status, stdout, stderr }. Throws when absent. */
@@ -105,4 +110,4 @@ class NetClient {
   stop(json = false) { return run(json ? ['stop', '--json'] : ['stop']); }
 }
 
-module.exports = { NetClient, getBinary, run, SDK_VERSION: "0.4.6" };
+module.exports = { NetClient, getBinary, run, SDK_VERSION: "0.4.7" };

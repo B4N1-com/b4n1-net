@@ -1,6 +1,6 @@
 # b4n1-net PHP SDK
 
-Sovereign transport — thin PHP wrapper around the bundled `b4n1net` engine.
+Sovereign transport — thin PHP wrapper around the `b4n1net` engine, fetched and verified on first use.
 
 ## Install
 

@@ -18,7 +18,7 @@ namespace B4n1Net;
 public sealed class NetClient
 {
     /// <summary>SDK version; it tracks the engine release.</summary>
-    public const string SdkVersion = "0.4.6";
+    public const string SdkVersion = "0.4.7";
 
     private readonly string _binary;
 
@@ -30,37 +30,13 @@ public sealed class NetClient
     }
 
     /// <summary>Absolute path of the engine, or null when this platform is not bundled.</summary>
+    /// <summary>
+    /// Ruta del motor: sale de B4N1_&lt;CRATE&gt;_BIN (o su alias de ruta) o del
+    /// asset del release, verificado y cacheado. Sin bin/ empotrado ni PATH.
+    /// </summary>
     public static string? ResolveBinary()
     {
-        var overridePath = Environment.GetEnvironmentVariable("B4N1NET_BIN_PATH");
-        if (!string.IsNullOrEmpty(overridePath) && File.Exists(overridePath))
-        {
-            return overridePath;
-        }
-
-        var arch = RuntimeInformation.ProcessArchitecture;
-        var name = RuntimeInformation.IsOSPlatform(OSPlatform.Linux)
-            ? (arch == Architecture.Arm64
-                ? "b4n1net-linux-arm64"
-                : arch == Architecture.X86
-                    ? "b4n1net-linux-ia32"
-                    : "b4n1net-linux-amd64")
-            : RuntimeInformation.IsOSPlatform(OSPlatform.OSX)
-                ? (arch == Architecture.Arm64
-                    ? "b4n1net-macos-arm64"
-                    : "b4n1net-macos-x64")
-                : RuntimeInformation.IsOSPlatform(OSPlatform.Windows)
-                    ? (arch == Architecture.X86
-                        ? "b4n1net-windows-ia32.exe"
-                        : "b4n1net-windows-amd64.exe")
-                    : null;
-        if (name == null)
-        {
-            return null;
-        }
-
-        var bundled = Path.Combine(AppContext.BaseDirectory, "bin", name);
-        return File.Exists(bundled) ? bundled : null;
+        return Resolver.Resolve();
     }
 
     public string Version() => Text("--version");
