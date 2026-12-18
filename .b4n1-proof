@@ -1,10 +1,10 @@
 {
   "version": "1.0",
-  "project_hash": "3e2180d945d2152c7cca238b2d980f50963a3c2443b1ef8dcb948a919c1ef1f6",
-  "identity_hash": "Bani Montoya",
+  "project_hash": "23cbeadb022ab0cd88e17bece8334514ce1493ad2e81d38c58262d5de05c8648",
+  "identity_hash": "Bani Montoya <628374+BaniMontoya@users.noreply.github.com>",
   "device_dna": "local-dev",
-  "timestamp_utc": 1797461592,
+  "timestamp_utc": 1797604728,
   "calendar_url": "https://alice.btc.calendar.opentimestamps.org",
-  "ots_receipt_b64": "AE9wZW5UaW1lc3RhbXBzAABQcm9vZgC/ieLohOiSlAEIPiGA2UXSFSx8yiOLLZgPUJY6PCRDse+Ny5SKkZwe8fbwCOfUFim3QrWyCPAgo9p/6mevCvYpuYp4iZy0J+dRUl7oOfMFMB+davAatakI8BCVAy7l8KHb183Q2JBnuWInCPEgw0wtkJbqa4oPWyCCOmQHbIC5ruyDn9oyFiJ8A9v4jWkI8CDTkiL1PS8nZSFdT6AkUtRdnTfDmkSQKsHu1DV60lh4cgjxBGsjFlfwCLapeKADknYXAIPf4w0u+QyOLi1odHRwczovL2FsaWNlLmJ0Yy5jYWxlbmRhci5vcGVudGltZXN0YW1wcy5vcmc=",
+  "ots_receipt_b64": "AE9wZW5UaW1lc3RhbXBzAABQcm9vZgC/ieLohOiSlAEII8vq2wIqsM2I4Xvs6DNFFM4Uk60ugdOMWCYtXeBchkjwCGYl0l59tpEDCPAg4vS9CtBkha+/XZb9zWzl5sIpSQ5lconZK931IDlIkj4I8BDntQBZ1Aqol9C73+WB7ybrCPEgzSImpIuw0pOJs1gMN6g8DQtZsMcKkt3sLIqFMXzG6RAI8CBuCABB+TqA8DGtOynNMq4eXahgWsJVCFwjwm73X9gXLAjxBGslRXjwCCzGPHzrA2GXAIPf4w0u+QyOLi1odHRwczovL2FsaWNlLmJ0Yy5jYWxlbmRhci5vcGVudGltZXN0YW1wcy5vcmc=",
   "status": "CalendarPending"
 }
