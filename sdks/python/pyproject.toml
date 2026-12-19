@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "b4n1-net"
-version = "0.4.7"
+version = "0.4.8"
 description = "b4n1-net — Sovereign Network Layer SDK. Thin Python wrapper around the b4n1-net binary (transport, framing, crypto, DNS)."
 authors = [
     {name = "Bani Montoya", email = "banimontoya@gmail.com"}
@@ -29,8 +29,7 @@ Repository = "https://github.com/B4N1-com/b4n1-net"
 b4n1net = "b4n1net.__main__:main"
 
 [tool.setuptools]
-packages = ["b4n1net", "b4n1net.bin"]
+packages = ["b4n1net"]
 
 [tool.setuptools.package-data]
-"b4n1net.bin" = ["*"]
 "b4n1net" = ["README.md"]

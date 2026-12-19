@@ -22,7 +22,7 @@ require_once __DIR__ . '/Resolver.php';
 
 final class Client
 {
-    public const SDK_VERSION = '0.4.7';
+    public const SDK_VERSION = '0.4.8';
 
     private string $binary;
 
