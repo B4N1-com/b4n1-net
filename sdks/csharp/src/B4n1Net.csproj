@@ -4,7 +4,7 @@
     <TargetFramework>net8.0</TargetFramework>
     <ImplicitUsings>disable</ImplicitUsings>
     <Nullable>enable</Nullable>
-    <PackageId>B4n1Net</PackageId>
+    <PackageId>b4n1.net</PackageId>
     <Version>0.4.8</Version>
     <Authors>Bani Montoya</Authors>
     <Description>Sovereign transport: sealed UDP frames with HMAC, AEAD and acknowledgements.</Description>

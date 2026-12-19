@@ -5,7 +5,7 @@ Sovereign transport — thin .NET wrapper around the bundled `b4n1net` engine.
 ## Install
 
 ```bash
-dotnet add package B4n1Net
+dotnet add package b4n1.net
 ```
 
 ## Quick start
