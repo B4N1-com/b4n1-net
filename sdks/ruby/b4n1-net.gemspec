@@ -3,7 +3,7 @@
 require_relative "lib/b4n1net"
 
 Gem::Specification.new do |spec|
-  spec.name          = "b4n1net"
+  spec.name          = "b4n1-net"
   spec.version       = B4n1Net::SDK_VERSION
   spec.authors       = ["Bani Montoya"]
   spec.summary       = "Sovereign transport: sealed UDP frames with HMAC, AEAD and acknowledgements."

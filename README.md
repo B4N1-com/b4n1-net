@@ -18,7 +18,7 @@
 [![npm downloads](https://img.shields.io/npm/dm/b4n1-net.svg)](https://www.npmjs.com/package/b4n1-net)
 [![NuGet](https://img.shields.io/nuget/v/B4n1Net.svg)](https://www.nuget.org/packages/B4n1Net)
 [![NuGet downloads](https://img.shields.io/nuget/dt/B4n1Net.svg)](https://www.nuget.org/packages/B4n1Net)
-[![RubyGems](https://img.shields.io/gem/v/b4n1net.svg)](https://rubygems.org/gems/b4n1net)
+[![RubyGems](https://img.shields.io/gem/v/b4n1-net.svg)](https://rubygems.org/gems/b4n1-net)
 [![Packagist](https://img.shields.io/packagist/v/b4n1/b4n1-net.svg)](https://packagist.org/packages/b4n1/b4n1-net)
 [![Go Reference](https://pkg.go.dev/badge/github.com/B4N1-com/b4n1-net/sdks/go.svg)](https://pkg.go.dev/github.com/B4N1-com/b4n1-net/sdks/go)
 
@@ -35,7 +35,7 @@
 | **PyPI** | Python 3.10+ | `b4n1-net` | `pip install b4n1-net` |
 | **npm** | Node.js | `b4n1-net` | `npm install b4n1-net` |
 | **NuGet** | .NET / C# | `B4n1Net` | `dotnet add package B4n1Net` |
-| **RubyGems** | Ruby | `b4n1net` | `gem install b4n1net` |
+| **RubyGems** | Ruby | `b4n1-net` | `gem install b4n1-net` |
 | **Packagist** | PHP 8.1+ | `b4n1/b4n1-net` | `composer require b4n1/b4n1-net` |
 | **Go** | Go 1.21+ | `b4n1-net/sdks/go` | `go get github.com/B4N1-com/b4n1-net/sdks/go` |
 

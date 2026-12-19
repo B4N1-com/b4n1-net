@@ -5,7 +5,7 @@ Sovereign transport — thin Ruby wrapper around the bundled `b4n1net` engine.
 ## Install
 
 ```bash
-gem install b4n1net
+gem install b4n1-net
 ```
 
 ## Quick start
