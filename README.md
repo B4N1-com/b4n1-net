@@ -39,7 +39,7 @@
 | **Packagist** | PHP 8.1+ | `b4n1/b4n1-net` | `composer require b4n1/b4n1-net` |
 | **Go** | Go 1.21+ | `b4n1-net/sdks/go` | `go get github.com/B4N1-com/b4n1-net/sdks/go` |
 
-All six packages ship the **same native core** (pre-compiled, no compiler needed). The SDKs are thin wrappers that spawn the bundled binary.
+All six packages use the **same native core** (pre-compiled, no compiler needed). The SDKs are thin wrappers that spawn the binary downloaded from the GitHub release on first use and verified against its `SHA256SUMS`.
 
 ---
 

@@ -35,7 +35,7 @@
 | **Verpacker** | PHP 8.1+ | `b4n1/b4n1-net` | `composer require b4n1/b4n1-net` |
 | **Gehen** | Gehen Sie 1.21+ | `b4n1-net/sdks/go` | `go get github.com/B4N1-com/b4n1-net/sdks/go` |
 
-Alle sechs Pakete liefern den **gleichen nativen Kern** (vorkompiliert, kein Compiler erforderlich). Die SDKs sind Thin Wrapper, die die gebündelte Binärdatei erzeugen.
+Alle sechs Pakete nutzen den **gleichen nativen Kern** (vorkompiliert, kein Compiler erforderlich). Die SDKs sind dünne Wrapper, die die aus dem GitHub-Release heruntergeladene Binärdatei starten.
 
 ---
 

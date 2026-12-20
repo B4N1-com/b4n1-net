@@ -35,7 +35,7 @@
 | **Empaquetador** | PHP 8.1+ | `b4n1/b4n1-net` | `composer require b4n1/b4n1-net` |
 | **Ir** | Ir 1.21+ | `b4n1-net/sdks/go` | `go get github.com/B4N1-com/b4n1-net/sdks/go` |
 
-Los seis paquetes incluyen el **mismo núcleo nativo** (precompilado, no se necesita compilador). Los SDK son envoltorios finos que generan el binario incluido.
+Los seis paquetes usan el **mismo núcleo nativo** (precompilado, no se necesita compilador). Los SDK son envoltorios finos que ejecutan el binario descargado del release de GitHub.
 
 ---
 
