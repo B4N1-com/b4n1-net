@@ -24,7 +24,7 @@ import java.util.Locale;
 public final class Resolver {
 
     public static final String CRATE = "b4n1-net";
-    public static final String VERSION = "0.4.9";
+    public static final String VERSION = "0.4.10";
     public static final String BIN_ENV = "B4N1_NET_BIN";
     public static final String LEGACY_ENV = "B4N1NET_BIN_PATH";
     public static final String CACHE_ENV = "B4N1_NET_CACHE_DIR";

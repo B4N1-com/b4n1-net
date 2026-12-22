@@ -1,8 +1,13 @@
 # Release history — b4n1-net
 
-The current release is **0.4.7**. Every language package on every channel
+The current release is **0.4.10**. Every language package on every channel
 carries the same version and downloads the prebuilt engine for its platform on
 first use, so nothing is compiled on the client machine.
+
+## 0.4.10 — 2026-12-22
+
+- Unified offline licensing (Ed25519 + ML-DSA key ring) in the SDK wrappers.
+- Rebuilt engine binaries for all supported platforms.
 
 ## 0.4.7 — 2026-12-16
 
