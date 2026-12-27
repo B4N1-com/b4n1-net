@@ -1,14 +1,16 @@
 <p align="center">
-  <img src="b4n1net_presentation.png" alt="B4N1 Net — Sovereign transport. Sealed frames. Zero trust." width="100%" />
+  <img src="../b4n1net_presentation.png" alt="B4N1 Net — Sovereign transport. Sealed frames. Zero trust." width="100%" />
 </p>
 
 <div align="center">
 
 # 📦 b4n1-net
 
-**主权运输。带有 HMAC、AEAD 和确认的密封 UDP 帧 — 一个本机核心、六个 SDK 包装器。没有第三方代理，没有云依赖，没有遥测。**
+[English](../README.md) · [Español](README.es.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português (BR)](README.pt-BR.md) · [Русский](README.ru.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [中文](README.zh-CN.md)
 
-[![License](https://img.shields.io/badge/license-BUSL--1.1-blue.svg)](LICENSE)
+**主权运输。带有 HMAC、AEAD 和确认的密封 UDP 帧 — 一个本机核心、七个 SDK 包装纸。 No third-party broker, no cloud dependency, no telemetry.**
+
+[![License](https://img.shields.io/badge/license-BUSL--1.1-blue.svg)](../LICENSE)
 [![PyPI](https://img.shields.io/pypi/v/b4n1-net.svg)](https://pypi.org/project/b4n1-net/)
 [![PyPI downloads](https://img.shields.io/pypi/dm/b4n1-net.svg)](https://pypi.org/project/b4n1-net/)
 [![Pepy downloads](https://img.shields.io/pepy/dt/b4n1-net.svg)](https://pepy.tech/project/b4n1-net)
@@ -20,22 +22,25 @@
 [![Packagist](https://img.shields.io/packagist/v/b4n1/b4n1-net.svg)](https://packagist.org/packages/b4n1/b4n1-net)
 [![Go Reference](https://pkg.go.dev/badge/github.com/B4N1-com/b4n1-net/sdks/go.svg)](https://pkg.go.dev/github.com/B4N1-com/b4n1-net/sdks/go)
 
+> **📖 完整手册 — [b4n1-com.github.io/b4n1-net](https://b4n1-com.github.io/b4n1-net/)**
+
 </div>
 
 ---
 
-## 📦 安装 — 6 个注册表，1 个核心
+## 📦 安装 — 7 个注册表，1 个核心
 
 | 登记处 | 语言 | 包裹 | 命令 |
 |----------|----------|---------|---------|
-| **PyPI** | Python 3.10+ | `b4n1-net` | `pip install b4n1-net` |
+| **PyPI** | Python 3.8+ | `b4n1-net` | `pip install b4n1-net` |
 | **npm** | Node.js | `b4n1-net` | `npm install b4n1-net` |
 | **NuGet** | .NET / C# | `b4n1.net` | `dotnet add package b4n1.net` |
-| **红宝石** | 红宝石 | `b4n1net` | `gem install b4n1net` |
-| **包装师** | PHP 8.1+ | `b4n1/b4n1-net` | `composer require b4n1/b4n1-net` |
-| **去** | 去1.21+ | `b4n1-net/sdks/go` | `go get github.com/B4N1-com/b4n1-net/sdks/go` |
+| **RubyGems** | Ruby | `b4n1-net` | `gem install b4n1-net` |
+| **Packagist** | PHP 8.1+ | `b4n1/b4n1-net` | `composer require b4n1/b4n1-net` |
+| **Go** | Go 1.21+ | `b4n1-net/sdks/go` | `go get github.com/B4N1-com/b4n1-net/sdks/go` |
+| **Maven 中央** | Java 11+ | `com.b4n1:b4n1-net` | `implementation 'com.b4n1:b4n1-net:0.4.6'` （0.4.11 待定） |
 
-所有六个软件包都提供**相同的本机核心**（预编译，无需编译器）。 SDK 是生成捆绑二进制文件的薄包装器。
+所有七个软件包都使用**相同的本机核心**（预编译，无需编译器）。 SDK 是薄包装器，生成从下载的二进制文件 GitHub 首次使用时发布并根据其进行验证 `SHA256SUMS`。
 
 ---
 
@@ -86,7 +91,7 @@ fmt.Println(net.Info())
 
 ## ⚙️配置
 
-SDK 自动解析本机二进制文件。使用环境变量覆盖：
+这 SDK 自动解析本机二进制文件。使用环境变量覆盖：
 
 ```bash
 export B4N1NET_BIN_PATH=/path/to/b4n1net-linux-amd64
@@ -98,12 +103,13 @@ export B4N1NET_BIN_PATH=/path/to/b4n1net-linux-amd64
 
 | 平台 | 架构 |
 |----------|---------------|
-| **Linux** | x86_64 |
-
-其他平台（macOS、Windows）的预编译二进制文件将作为后续跟踪。
+| **Linux** | x86_64、arm64、x86 |
+| **macOS** | x86_64、arm64 |
+| **Windows** | x86_64, x86 |
 
 ---
 
 ## 📄 许可证
 
-商业源许可证 1.1 — 请参阅 [许可证](LICENSE) 和 [EULA.txt](EULA.txt)。
+商业源许可证 1.1 — 请参阅 [许可证](../LICENSE) 和 [EULA。TXT](../EULA.txt)。
+

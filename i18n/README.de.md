@@ -1,14 +1,16 @@
 <p align="center">
-  <img src="b4n1net_presentation.png" alt="B4N1 Net — Sovereign transport. Sealed frames. Zero trust." width="100%" />
+  <img src="../b4n1net_presentation.png" alt="B4N1 Net — Sovereign transport. Sealed frames. Zero trust." width="100%" />
 </p>
 
 <div align="center">
 
 # 📦 b4n1-net
 
-**Hoheitstransport. Versiegelte UDP-Frames mit HMAC, AEAD und Bestätigungen – ein nativer Kern, sechs SDK-Wrapper. Kein Drittanbieter-Broker, keine Cloud-Abhängigkeit, keine Telemetrie.**
+[English](../README.md) · [Español](README.es.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português (BR)](README.pt-BR.md) · [Русский](README.ru.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [中文](README.zh-CN.md)
 
-[![License](https://img.shields.io/badge/license-BUSL--1.1-blue.svg)](LICENSE)
+**Hoheitstransport. Versiegelte UDP-Frames mit HMAC, AEAD und Bestätigungen – ein nativer Kern, sieben SDK Wrapper. Kein Drittanbieter-Broker, keine Cloud-Abhängigkeit, keine Telemetrie.**
+
+[![License](https://img.shields.io/badge/license-BUSL--1.1-blue.svg)](../LICENSE)
 [![PyPI](https://img.shields.io/pypi/v/b4n1-net.svg)](https://pypi.org/project/b4n1-net/)
 [![PyPI downloads](https://img.shields.io/pypi/dm/b4n1-net.svg)](https://pypi.org/project/b4n1-net/)
 [![Pepy downloads](https://img.shields.io/pepy/dt/b4n1-net.svg)](https://pepy.tech/project/b4n1-net)
@@ -20,22 +22,25 @@
 [![Packagist](https://img.shields.io/packagist/v/b4n1/b4n1-net.svg)](https://packagist.org/packages/b4n1/b4n1-net)
 [![Go Reference](https://pkg.go.dev/badge/github.com/B4N1-com/b4n1-net/sdks/go.svg)](https://pkg.go.dev/github.com/B4N1-com/b4n1-net/sdks/go)
 
+> **📖 Vollständiges Handbuch — [b4n1-com.github.io/b4n1-net](https://b4n1-com.github.io/b4n1-net/)**
+
 </div>
 
 ---
 
-## 📦 Installation – 6 Register, 1 Kern
+## 📦 Installation – 7 Register, 1 Kern
 
 | Registrierung | Sprache | Paket | Befehl |
 |----------|----------|---------|---------|
-| **PyPI** | Python 3.10+ | `b4n1-net` | `pip install b4n1-net` |
+| **PyPI** | Python 3.8+ | `b4n1-net` | `pip install b4n1-net` |
 | **npm** | Node.js | `b4n1-net` | `npm install b4n1-net` |
 | **NuGet** | .NET / C# | `b4n1.net` | `dotnet add package b4n1.net` |
-| **RubyGems** | Rubin | `b4n1net` | `gem install b4n1net` |
-| **Verpacker** | PHP 8.1+ | `b4n1/b4n1-net` | `composer require b4n1/b4n1-net` |
-| **Gehen** | Gehen Sie 1.21+ | `b4n1-net/sdks/go` | `go get github.com/B4N1-com/b4n1-net/sdks/go` |
+| **RubyGems** | Ruby | `b4n1-net` | `gem install b4n1-net` |
+| **Packagist** | PHP 8.1+ | `b4n1/b4n1-net` | `composer require b4n1/b4n1-net` |
+| **Go** | Go 1.21+ | `b4n1-net/sdks/go` | `go get github.com/B4N1-com/b4n1-net/sdks/go` |
+| **Maven Zentral** | Java 11+ | `com.b4n1:b4n1-net` | `implementation 'com.b4n1:b4n1-net:0.4.6'` (0.4.11 dort ausstehend) |
 
-Alle sechs Pakete nutzen den **gleichen nativen Kern** (vorkompiliert, kein Compiler erforderlich). Die SDKs sind dünne Wrapper, die die aus dem GitHub-Release heruntergeladene Binärdatei starten.
+Alle sieben Pakete verwenden den **gleichen nativen Kern** (vorkompiliert, kein Compiler erforderlich). Die SDKs sind Thin Wrapper, die die vom heruntergeladenen Binärdateien erzeugen GitHub Freigabe bei der ersten Verwendung und überprüft gegen seine `SHA256SUMS`.
 
 ---
 
@@ -86,7 +91,7 @@ fmt.Println(net.Info())
 
 ## ⚙️ Konfiguration
 
-Das SDK löst die native Binärdatei automatisch auf. Mit einer Umgebungsvariablen überschreiben:
+Der SDK Löst die native Binärdatei automatisch auf. Mit einer Umgebungsvariablen überschreiben:
 
 ```bash
 export B4N1NET_BIN_PATH=/path/to/b4n1net-linux-amd64
@@ -98,12 +103,13 @@ export B4N1NET_BIN_PATH=/path/to/b4n1net-linux-amd64
 
 | Plattform | Architekturen |
 |----------|---------------|
-| **Linux** | x86_64 |
-
-Als Folgemaßnahme werden vorkompilierte Binärdateien für weitere Plattformen (macOS, Windows) verfolgt.
+| **Linux** | x86_64, arm64, x86 |
+| **macOS** | x86_64, arm64 |
+| **Windows** | x86_64, x86 |
 
 ---
 
 ## 📄 Lizenz
 
-Business Source-Lizenz 1.1 – siehe [LIZENZ](LICENSE) und [EULA.txt](EULA.txt).
+Business Source-Lizenz 1.1 – siehe [LIZENZ](../LICENSE) Und [EULA.txt](../EULA.txt).
+

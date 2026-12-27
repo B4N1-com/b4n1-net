@@ -1,14 +1,16 @@
 <p align="center">
-  <img src="b4n1net_presentation.png" alt="B4N1 Net — Sovereign transport. Sealed frames. Zero trust." width="100%" />
+  <img src="../b4n1net_presentation.png" alt="B4N1 Net — Sovereign transport. Sealed frames. Zero trust." width="100%" />
 </p>
 
 <div align="center">
 
 # 📦 b4n1-net
 
-**主権輸送。 HMAC、AEAD、確認応答を備えたシールドされた UDP フレーム — 1 つのネイティブ コア、6 つの SDK ラッパー。サードパーティのブローカー、クラウドへの依存関係、テレメトリはありません。**
+[English](../README.md) · [Español](README.es.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português (BR)](README.pt-BR.md) · [Русский](README.ru.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [中文](README.zh-CN.md)
 
-[![License](https://img.shields.io/badge/license-BUSL--1.1-blue.svg)](LICENSE)
+**主権輸送。 HMAC、AEAD、確認応答を備えたシールドされた UDP フレーム — 1 つのネイティブ コア、7 つのネイティブ コア SDK ラッパー。サードパーティのブローカー、クラウドへの依存関係、テレメトリはありません。**
+
+[![License](https://img.shields.io/badge/license-BUSL--1.1-blue.svg)](../LICENSE)
 [![PyPI](https://img.shields.io/pypi/v/b4n1-net.svg)](https://pypi.org/project/b4n1-net/)
 [![PyPI downloads](https://img.shields.io/pypi/dm/b4n1-net.svg)](https://pypi.org/project/b4n1-net/)
 [![Pepy downloads](https://img.shields.io/pepy/dt/b4n1-net.svg)](https://pepy.tech/project/b4n1-net)
@@ -20,22 +22,25 @@
 [![Packagist](https://img.shields.io/packagist/v/b4n1/b4n1-net.svg)](https://packagist.org/packages/b4n1/b4n1-net)
 [![Go Reference](https://pkg.go.dev/badge/github.com/B4N1-com/b4n1-net/sdks/go.svg)](https://pkg.go.dev/github.com/B4N1-com/b4n1-net/sdks/go)
 
+> **📖 完全なマニュアル — [b4n1-com.github.io/b4n1-net](https://b4n1-com.github.io/b4n1-net/)**
+
 </div>
 
 ---
 
-## 📦 インストール — 6 レジストリ、1 コア
+## 📦 インストール — 7 レジストリ、1 コア
 
 | レジストリ | 言語 | パッケージ | 指示 |
 |----------|----------|---------|---------|
-| **PyPI** | Python 3.10+ | `b4n1-net` | `pip install b4n1-net` |
+| **PyPI** | Python 3.8+ | `b4n1-net` | `pip install b4n1-net` |
 | **npm** | Node.js | `b4n1-net` | `npm install b4n1-net` |
 | **NuGet** | .NET / C# | `b4n1.net` | `dotnet add package b4n1.net` |
-| **ルビージェム** | ルビー | `b4n1net` | `gem install b4n1net` |
-| **パッケージニスト** | PHP 8.1+ | `b4n1/b4n1-net` | `composer require b4n1/b4n1-net` |
-| **行く** | ゴー 1.21+ | `b4n1-net/sdks/go` | `go get github.com/B4N1-com/b4n1-net/sdks/go` |
+| **RubyGems** | Ruby | `b4n1-net` | `gem install b4n1-net` |
+| **Packagist** | PHP 8.1+ | `b4n1/b4n1-net` | `composer require b4n1/b4n1-net` |
+| **Go** | Go 1.21+ | `b4n1-net/sdks/go` | `go get github.com/B4N1-com/b4n1-net/sdks/go` |
+| **Maven 中央** | Java 11+ | `com.b4n1:b4n1-net` | `implementation 'com.b4n1:b4n1-net:0.4.6'` (0.4.11 保留中) |
 
-6 つのパッケージはすべて **同じネイティブ コア** (コンパイル済み、コンパイラは不要) を使用します。SDK は、GitHub リリースからダウンロードしたバイナリを起動する薄いラッパーです。
+7 つのパッケージはすべて **同じネイティブ コア** (事前にコンパイルされており、コンパイラーは必要ありません) を使用します。 SDK は、からダウンロードされたバイナリを生成する薄いラッパーです。 GitHub 最初の使用時にリリースされ、その `SHA256SUMS`。
 
 ---
 
@@ -86,7 +91,7 @@ fmt.Println(net.Info())
 
 ## ⚙️ 構成
 
-SDK はネイティブ バイナリを自動的に解決します。環境変数でオーバーライドします。
+の SDK ネイティブバイナリを自動的に解決します。環境変数でオーバーライドします。
 
 ```bash
 export B4N1NET_BIN_PATH=/path/to/b4n1net-linux-amd64
@@ -98,12 +103,13 @@ export B4N1NET_BIN_PATH=/path/to/b4n1net-linux-amd64
 
 | プラットフォーム | アーキテクチャ |
 |----------|---------------|
-| **Linux** | x86_64 |
-
-追加のプラットフォーム (macOS、Windows) 用にコンパイル済みのバイナリがフォローアップとして追跡されます。
+| **Linux** | x86_64、arm64、x86 |
+| **macOS** | x86_64、arm64 |
+| **Windows** | x86_64、x86 |
 
 ---
 
 ## 📄ライセンス
 
-ビジネス ソース ライセンス 1.1 — [ライセンス] を参照](LICENSE) および [EULA.txt]](EULA.txt)。
+ビジネス ソース ライセンス 1.1 — [ライセンス] を参照](../LICENSE) そして [EULA。TXT](../EULA.txt)。
+

@@ -1,14 +1,16 @@
 <p align="center">
-  <img src="b4n1net_presentation.png" alt="B4N1 Net — Sovereign transport. Sealed frames. Zero trust." width="100%" />
+  <img src="../b4n1net_presentation.png" alt="B4N1 Net — Sovereign transport. Sealed frames. Zero trust." width="100%" />
 </p>
 
 <div align="center">
 
 # 📦 b4n1-net
 
-**संप्रभु परिवहन। एचएमएसी, एईएडी और पावती के साथ सीलबंद यूडीपी फ्रेम - एक देशी कोर, छह एसडीके रैपर। कोई तृतीय-पक्ष ब्रोकर नहीं, कोई क्लाउड निर्भरता नहीं, कोई टेलीमेट्री नहीं।**
+[English](../README.md) · [Español](README.es.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português (BR)](README.pt-BR.md) · [Русский](README.ru.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [中文](README.zh-CN.md)
 
-[![License](https://img.shields.io/badge/license-BUSL--1.1-blue.svg)](LICENSE)
+**संप्रभु परिवहन। एचएमएसी, एईएडी और पावती के साथ सीलबंद यूडीपी फ्रेम - एक मूल कोर, सात SDK रैपर. कोई तृतीय-पक्ष ब्रोकर नहीं, कोई क्लाउड निर्भरता नहीं, कोई टेलीमेट्री नहीं।**
+
+[![License](https://img.shields.io/badge/license-BUSL--1.1-blue.svg)](../LICENSE)
 [![PyPI](https://img.shields.io/pypi/v/b4n1-net.svg)](https://pypi.org/project/b4n1-net/)
 [![PyPI downloads](https://img.shields.io/pypi/dm/b4n1-net.svg)](https://pypi.org/project/b4n1-net/)
 [![Pepy downloads](https://img.shields.io/pepy/dt/b4n1-net.svg)](https://pepy.tech/project/b4n1-net)
@@ -20,22 +22,25 @@
 [![Packagist](https://img.shields.io/packagist/v/b4n1/b4n1-net.svg)](https://packagist.org/packages/b4n1/b4n1-net)
 [![Go Reference](https://pkg.go.dev/badge/github.com/B4N1-com/b4n1-net/sdks/go.svg)](https://pkg.go.dev/github.com/B4N1-com/b4n1-net/sdks/go)
 
+> **📖 पूर्ण मैनुअल — [b4n1-com.github.io/b4n1-net](https://b4n1-com.github.io/b4n1-net/)**
+
 </div>
 
 ---
 
-## 📦 इंस्टालेशन - 6 रजिस्ट्रियां, 1 कोर
+## 📦 इंस्टालेशन - 7 रजिस्ट्रियां, 1 कोर
 
 | रजिस्ट्री | भाषा | पैकेट | आज्ञा |
 |----------|----------|---------|---------|
-| **पीईपीआई** | पायथन 3.10+ | `b4n1-net` | `pip install b4n1-net` |
-| **एनपीएम** | नोड.जे.एस | `b4n1-net` | `npm install b4n1-net` |
-| **न्यूगेट** | .नेट/सी# | `b4n1.net` | `dotnet add package b4n1.net` |
-| **रूबीजेम्स** | रूबी | `b4n1net` | `gem install b4n1net` |
-| **पैकेजिस्ट** | पीएचपी 8.1+ | `b4n1/b4n1-net` | `composer require b4n1/b4n1-net` |
-| **जाना** | 1.21+ जाओ | `b4n1-net/sdks/go` | `go get github.com/B4N1-com/b4n1-net/sdks/go` |
+| **PyPI** | Python 3.8+ | `b4n1-net` | `pip install b4n1-net` |
+| **npm** | Node.js | `b4n1-net` | `npm install b4n1-net` |
+| **NuGet** | .NET / C# | `b4n1.net` | `dotnet add package b4n1.net` |
+| **RubyGems** | Ruby | `b4n1-net` | `gem install b4n1-net` |
+| **Packagist** | PHP 8.1+ | `b4n1/b4n1-net` | `composer require b4n1/b4n1-net` |
+| **Go** | Go 1.21+ | `b4n1-net/sdks/go` | `go get github.com/B4N1-com/b4n1-net/sdks/go` |
+| **Maven सेंट्रल** | Java 11+ | `com.b4n1:b4n1-net` | `implementation 'com.b4n1:b4n1-net:0.4.6'` (0.4.11 वहां लंबित है) |
 
-सभी छह पैकेज **समान नेटिव कोर** (पूर्व-संकलित, किसी कंपाइलर की आवश्यकता नहीं) का उपयोग करते हैं। एसडीके पतले रैपर हैं जो GitHub रिलीज़ से डाउनलोड की गई बाइनरी चलाते हैं।
+सभी सात पैकेज **समान मूल कोर** (पूर्व-संकलित, किसी कंपाइलर की आवश्यकता नहीं) का उपयोग करते हैं। एसडीके पतले रैपर होते हैं जो डाउनलोड की गई बाइनरी को उत्पन्न करते हैं  GitHub पहले उपयोग पर जारी करें और इसके विरुद्ध सत्यापित करें `SHA256SUMS`.
 
 ---
 
@@ -86,7 +91,7 @@ fmt.Println(net.Info())
 
 ## ⚙️विन्यास
 
-SDK मूल बाइनरी को स्वचालित रूप से हल करता है। पर्यावरण चर के साथ ओवरराइड करें:
+ SDK मूल बाइनरी को स्वचालित रूप से हल करता है। पर्यावरण चर के साथ ओवरराइड करें:
 
 ```bash
 export B4N1NET_BIN_PATH=/path/to/b4n1net-linux-amd64
@@ -98,12 +103,13 @@ export B4N1NET_BIN_PATH=/path/to/b4n1net-linux-amd64
 
 | प्लैटफ़ॉर्म | वास्तुकला |
 |----------|---------------|
-| **लिनक्स** | x86_64 |
-
-अतिरिक्त प्लेटफ़ॉर्म (macOS, Windows) के लिए पूर्व-संकलित बायनेरिज़ को अनुवर्ती के रूप में ट्रैक किया जाता है।
+| **Linux** | x86_64, आर्म64, x86 |
+| **macOS** | x86_64, आर्म64 |
+| **Windows** | x86_64, x86 |
 
 ---
 
 ## 📄लाइसेंस
 
-बिजनेस सोर्स लाइसेंस 1.1 - देखें [लाइसेंस](LICENSE) और [EULA.txt](EULA.txt).
+बिजनेस सोर्स लाइसेंस 1.1 - देखें [लाइसेंस](../LICENSE) और [EULA।TXT](../EULA.txt).
+

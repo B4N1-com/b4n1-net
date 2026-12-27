@@ -1,14 +1,16 @@
 <p align="center">
-  <img src="b4n1net_presentation.png" alt="B4N1 Net — Sovereign transport. Sealed frames. Zero trust." width="100%" />
+  <img src="../b4n1net_presentation.png" alt="B4N1 Net — Sovereign transport. Sealed frames. Zero trust." width="100%" />
 </p>
 
 <div align="center">
 
 # 📦 b4n1-net
 
-**Transport souverain. Cadres UDP scellés avec HMAC, AEAD et accusés de réception : un cœur natif, six wrappers SDK. Pas de courtier tiers, pas de dépendance au cloud, pas de télémétrie.**
+[English](../README.md) · [Español](README.es.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português (BR)](README.pt-BR.md) · [Русский](README.ru.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [中文](README.zh-CN.md)
 
-[![License](https://img.shields.io/badge/license-BUSL--1.1-blue.svg)](LICENSE)
+**Transport souverain. Trames UDP scellées avec HMAC, AEAD et accusés de réception : un cœur natif, sept SDK emballages. Pas de courtier tiers, pas de dépendance au cloud, pas de télémétrie.**
+
+[![License](https://img.shields.io/badge/license-BUSL--1.1-blue.svg)](../LICENSE)
 [![PyPI](https://img.shields.io/pypi/v/b4n1-net.svg)](https://pypi.org/project/b4n1-net/)
 [![PyPI downloads](https://img.shields.io/pypi/dm/b4n1-net.svg)](https://pypi.org/project/b4n1-net/)
 [![Pepy downloads](https://img.shields.io/pepy/dt/b4n1-net.svg)](https://pepy.tech/project/b4n1-net)
@@ -20,22 +22,25 @@
 [![Packagist](https://img.shields.io/packagist/v/b4n1/b4n1-net.svg)](https://packagist.org/packages/b4n1/b4n1-net)
 [![Go Reference](https://pkg.go.dev/badge/github.com/B4N1-com/b4n1-net/sdks/go.svg)](https://pkg.go.dev/github.com/B4N1-com/b4n1-net/sdks/go)
 
+> **📖 Manuel complet — [b4n1-com.github.io/b4n1-net](https://b4n1-com.github.io/b4n1-net/)**
+
 </div>
 
 ---
 
-## 📦 Installation — 6 registres, 1 cœur
+## 📦 Installation — 7 registres, 1 cœur
 
 | Enregistrement | Langue | Emballer | Commande |
 |----------|----------|---------|---------|
-| **PyPI** | Python3.10+ | `b4n1-net` | `pip install b4n1-net` |
-| **npm** | Noeud.js | `b4n1-net` | `npm install b4n1-net` |
-| **NuGet** | .NET/C# | `b4n1.net` | `dotnet add package b4n1.net` |
-| **RubisGemmes** | Rubis | `b4n1net` | `gem install b4n1net` |
-| **Emballeur** | PHP8.1+ | `b4n1/b4n1-net` | `composer require b4n1/b4n1-net` |
-| **Aller** | Allez 1.21+ | `b4n1-net/sdks/go` | `go get github.com/B4N1-com/b4n1-net/sdks/go` |
+| **PyPI** | Python 3.8+ | `b4n1-net` | `pip install b4n1-net` |
+| **npm** | Node.js | `b4n1-net` | `npm install b4n1-net` |
+| **NuGet** | .NET / C# | `b4n1.net` | `dotnet add package b4n1.net` |
+| **RubyGems** | Ruby | `b4n1-net` | `gem install b4n1-net` |
+| **Packagist** | PHP 8.1+ | `b4n1/b4n1-net` | `composer require b4n1/b4n1-net` |
+| **Go** | Go 1.21+ | `b4n1-net/sdks/go` | `go get github.com/B4N1-com/b4n1-net/sdks/go` |
+| **Maven Central** | Java 11+ | `com.b4n1:b4n1-net` | `implementation 'com.b4n1:b4n1-net:0.4.6'` (0.4.11 en attente là-bas) |
 
-Les six packages sont livrés avec le **même noyau natif** (précompilé, aucun compilateur n'est nécessaire). Les SDK sont des wrappers minces qui génèrent le binaire fourni.
+Les sept packages utilisent le **même noyau natif** (précompilé, aucun compilateur requis). Les SDK sont des wrappers minces qui génèrent le binaire téléchargé à partir du GitHub libération lors de la première utilisation et vérifié par rapport à son `SHA256SUMS`.
 
 ---
 
@@ -98,12 +103,13 @@ export B4N1NET_BIN_PATH=/path/to/b4n1net-linux-amd64
 
 | Plate-forme | Architectures |
 |----------|---------------|
-| **Linux** | x86_64 |
-
-Les binaires précompilés pour des plates-formes supplémentaires (macOS, Windows) sont suivis à titre de suivi.
+| **Linux** | x86_64, bras64, x86 |
+| **macOS** | x86_64, bras64 |
+| **Windows** | x86_64, x86 |
 
 ---
 
 ## 📄 Licence
 
-Licence Business Source 1.1 — voir [LICENCE](LICENSE) et [CLUF.txt](EULA.txt).
+Licence Business Source 1.1 — voir [LICENCE](../LICENSE) et [EULA.SMS](../EULA.txt).
+

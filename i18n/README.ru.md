@@ -1,14 +1,16 @@
 <p align="center">
-  <img src="b4n1net_presentation.png" alt="B4N1 Net — Sovereign transport. Sealed frames. Zero trust." width="100%" />
+  <img src="../b4n1net_presentation.png" alt="B4N1 Net — Sovereign transport. Sealed frames. Zero trust." width="100%" />
 </p>
 
 <div align="center">
 
 # 📦 b4n1-net
 
-**Суверенный транспорт. Запечатанные кадры UDP с HMAC, AEAD и подтверждениями — одно собственное ядро, шесть оболочек SDK. Никакого стороннего брокера, никакой зависимости от облака, никакой телеметрии.**
+[English](../README.md) · [Español](README.es.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português (BR)](README.pt-BR.md) · [Русский](README.ru.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [中文](README.zh-CN.md)
 
-[![License](https://img.shields.io/badge/license-BUSL--1.1-blue.svg)](LICENSE)
+**Суверенный транспорт. Запечатанные кадры UDP с HMAC, AEAD и подтверждениями — одно собственное ядро, семь SDK обертки. Никакого стороннего брокера, никакой зависимости от облака, никакой телеметрии.**
+
+[![License](https://img.shields.io/badge/license-BUSL--1.1-blue.svg)](../LICENSE)
 [![PyPI](https://img.shields.io/pypi/v/b4n1-net.svg)](https://pypi.org/project/b4n1-net/)
 [![PyPI downloads](https://img.shields.io/pypi/dm/b4n1-net.svg)](https://pypi.org/project/b4n1-net/)
 [![Pepy downloads](https://img.shields.io/pepy/dt/b4n1-net.svg)](https://pepy.tech/project/b4n1-net)
@@ -20,22 +22,25 @@
 [![Packagist](https://img.shields.io/packagist/v/b4n1/b4n1-net.svg)](https://packagist.org/packages/b4n1/b4n1-net)
 [![Go Reference](https://pkg.go.dev/badge/github.com/B4N1-com/b4n1-net/sdks/go.svg)](https://pkg.go.dev/github.com/B4N1-com/b4n1-net/sdks/go)
 
+> **📖 Полное руководство — [b4n1-com.github.io/b4n1-net](https://b4n1-com.github.io/b4n1-net/)**
+
 </div>
 
 ---
 
-## 📦 Установка — 6 реестров, 1 ядро
+## 📦 Установка — 7 реестров, 1 ядро
 
 | Реестр | Язык | Упаковка | Команда |
 |----------|----------|---------|---------|
-| **ПиПИ** | Питон 3.10+ | `b4n1-net` | `pip install b4n1-net` |
-| **нпм** | Node.js | `b4n1-net` | `npm install b4n1-net` |
-| **НюГет** | .NET/С# | `b4n1.net` | `dotnet add package b4n1.net` |
-| **РубиДжемс** | Руби | `b4n1net` | `gem install b4n1net` |
-| **Упаковщик** | PHP 8.1+ | `b4n1/b4n1-net` | `composer require b4n1/b4n1-net` |
-| **Идти** | Перейти 1.21+ | `b4n1-net/sdks/go` | `go get github.com/B4N1-com/b4n1-net/sdks/go` |
+| **PyPI** | Python 3.8+ | `b4n1-net` | `pip install b4n1-net` |
+| **npm** | Node.js | `b4n1-net` | `npm install b4n1-net` |
+| **NuGet** | .NET / C# | `b4n1.net` | `dotnet add package b4n1.net` |
+| **RubyGems** | Ruby | `b4n1-net` | `gem install b4n1-net` |
+| **Packagist** | PHP 8.1+ | `b4n1/b4n1-net` | `composer require b4n1/b4n1-net` |
+| **Go** | Go 1.21+ | `b4n1-net/sdks/go` | `go get github.com/B4N1-com/b4n1-net/sdks/go` |
+| **Maven Центральный** | Java 11+ | `com.b4n1:b4n1-net` | `implementation 'com.b4n1:b4n1-net:0.4.6'` (там ожидается версия 0.4.11) |
 
-Все шесть пакетов поставляются с одним и тем же собственным ядром** (предварительно скомпилированным, компилятор не требуется). SDK представляют собой тонкие оболочки, которые порождают связанный двоичный файл.
+Все семь пакетов используют **одно и то же собственное ядро** (предварительно скомпилированное, компилятор не требуется). SDK представляют собой тонкие оболочки, которые порождают двоичный файл, загруженный с  GitHub выпущен при первом использовании и проверен на соответствие `SHA256SUMS`.
 
 ---
 
@@ -86,7 +91,7 @@ fmt.Println(net.Info())
 
 ## ⚙️ Конфигурация
 
-SDK автоматически разрешает собственный двоичный файл. Переопределить с помощью переменной среды:
+ SDK автоматически разрешает собственный двоичный файл. Переопределить с помощью переменной среды:
 
 ```bash
 export B4N1NET_BIN_PATH=/path/to/b4n1net-linux-amd64
@@ -98,12 +103,13 @@ export B4N1NET_BIN_PATH=/path/to/b4n1net-linux-amd64
 
 | Платформа | Архитектуры |
 |----------|---------------|
-| **Линукс** | x86_64 |
-
-Предварительно скомпилированные двоичные файлы для дополнительных платформ (macOS, Windows) отслеживаются в дальнейшем.
+| **Linux** | x86_64, arm64, x86 |
+| **macOS** | x86_64, arm64 |
+| **Windows** | х86_64, х86 |
 
 ---
 
 ## 📄 Лицензия
 
-Лицензия Business Source 1.1 — см. [ЛИЦЕНЗИЯ](LICENSE) и [EULA.txt](EULA.txt).
+Лицензия Business Source 1.1 — см. [ЛИЦЕНЗИЯ](../LICENSE) и [EULA.текст](../EULA.txt).
+

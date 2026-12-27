@@ -1,14 +1,16 @@
 <p align="center">
-  <img src="b4n1net_presentation.png" alt="B4N1 Net — Sovereign transport. Sealed frames. Zero trust." width="100%" />
+  <img src="../b4n1net_presentation.png" alt="B4N1 Net — Sovereign transport. Sealed frames. Zero trust." width="100%" />
 </p>
 
 <div align="center">
 
 # 📦 b4n1-net
 
-**주권 운송. HMAC, AEAD 및 승인이 포함된 봉인된 UDP 프레임 - 기본 코어 1개, SDK 래퍼 6개. 타사 브로커, 클라우드 종속성, 원격 측정이 없습니다.**
+[English](../README.md) · [Español](README.es.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português (BR)](README.pt-BR.md) · [Русский](README.ru.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [中文](README.zh-CN.md)
 
-[![License](https://img.shields.io/badge/license-BUSL--1.1-blue.svg)](LICENSE)
+**주권 운송. HMAC, AEAD 및 승인이 포함된 봉인된 UDP 프레임 - 기본 코어 1개, 7개 SDK 래퍼. 타사 브로커, 클라우드 종속성, 원격 측정이 없습니다.**
+
+[![License](https://img.shields.io/badge/license-BUSL--1.1-blue.svg)](../LICENSE)
 [![PyPI](https://img.shields.io/pypi/v/b4n1-net.svg)](https://pypi.org/project/b4n1-net/)
 [![PyPI downloads](https://img.shields.io/pypi/dm/b4n1-net.svg)](https://pypi.org/project/b4n1-net/)
 [![Pepy downloads](https://img.shields.io/pepy/dt/b4n1-net.svg)](https://pepy.tech/project/b4n1-net)
@@ -20,22 +22,25 @@
 [![Packagist](https://img.shields.io/packagist/v/b4n1/b4n1-net.svg)](https://packagist.org/packages/b4n1/b4n1-net)
 [![Go Reference](https://pkg.go.dev/badge/github.com/B4N1-com/b4n1-net/sdks/go.svg)](https://pkg.go.dev/github.com/B4N1-com/b4n1-net/sdks/go)
 
+> **📖 전체 매뉴얼 — [b4n1-com.github.io/b4n1-net](https://b4n1-com.github.io/b4n1-net/)**
+
 </div>
 
 ---
 
-## 📦 설치 — 레지스트리 6개, 코어 1개
+## 📦 설치 — 레지스트리 7개, 코어 1개
 
 | 기재 | 언어 | 패키지 | 명령 |
 |----------|----------|---------|---------|
-| **PyPI** | 파이썬 3.10+ | `b4n1-net` | `pip install b4n1-net` |
+| **PyPI** | Python 3.8+ | `b4n1-net` | `pip install b4n1-net` |
 | **npm** | Node.js | `b4n1-net` | `npm install b4n1-net` |
-| **누겟** | .NET/C# | `b4n1.net` | `dotnet add package b4n1.net` |
-| **RubyGems** | 루비 | `b4n1net` | `gem install b4n1net` |
-| **패키지 담당자** | PHP 8.1+ | `b4n1/b4n1-net` | `composer require b4n1/b4n1-net` |
-| **가다** | 1.21+로 이동 | `b4n1-net/sdks/go` | `go get github.com/B4N1-com/b4n1-net/sdks/go` |
+| **NuGet** | .NET / C# | `b4n1.net` | `dotnet add package b4n1.net` |
+| **RubyGems** | Ruby | `b4n1-net` | `gem install b4n1-net` |
+| **Packagist** | PHP 8.1+ | `b4n1/b4n1-net` | `composer require b4n1/b4n1-net` |
+| **Go** | Go 1.21+ | `b4n1-net/sdks/go` | `go get github.com/B4N1-com/b4n1-net/sdks/go` |
+| **Maven 본부** | Java 11세 이상 | `com.b4n1:b4n1-net` | `implementation 'com.b4n1:b4n1-net:0.4.6'` (0.4.11 보류 중) |
 
-6개 패키지 모두 **동일한 네이티브 코어**를 사용합니다(사전 컴파일되어 컴파일러가 필요하지 않음). SDK는 GitHub 릴리스에서 내려받은 바이너리를 실행하는 얇은 래퍼입니다.
+7개 패키지 모두 **동일한 기본 코어**를 사용합니다(사전 컴파일되어 컴파일러가 필요하지 않음). SDK는 SDK에서 다운로드한 바이너리를 생성하는 씬 래퍼입니다. GitHub 처음 사용할 때 릴리스되고 그에 대해 검증되었습니다. `SHA256SUMS`.
 
 ---
 
@@ -86,7 +91,7 @@ fmt.Println(net.Info())
 
 ## ⚙️ 구성
 
-SDK는 기본 바이너리를 자동으로 확인합니다. 환경 변수로 재정의합니다.
+그만큼 SDK 네이티브 바이너리를 자동으로 확인합니다. 환경 변수로 재정의합니다.
 
 ```bash
 export B4N1NET_BIN_PATH=/path/to/b4n1net-linux-amd64
@@ -98,12 +103,13 @@ export B4N1NET_BIN_PATH=/path/to/b4n1net-linux-amd64
 
 | 플랫폼 | 아키텍처 |
 |----------|---------------|
-| **리눅스** | x86_64 |
-
-추가 플랫폼(macOS, Windows)용으로 미리 컴파일된 바이너리는 후속 조치로 추적됩니다.
+| **Linux** | x86_64, arm64, x86 |
+| **macOS** | x86_64, arm64 |
+| **Windows** | x86_64, x86 |
 
 ---
 
 ## 📄 라이선스
 
-비즈니스 소스 라이선스 1.1 - [LICENSE] 참조](LICENSE) 그리고 [EULA.txt](EULA.txt).
+비즈니스 소스 라이선스 1.1 - [LICENSE] 참조](../LICENSE) 그리고 [EULA.txt](../EULA.txt).
+
