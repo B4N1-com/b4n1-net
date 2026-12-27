@@ -8,7 +8,7 @@
 
 [English](README.md) · [Español](i18n/README.es.md) · [Deutsch](i18n/README.de.md) · [Français](i18n/README.fr.md) · [Italiano](i18n/README.it.md) · [Português (BR)](i18n/README.pt-BR.md) · [Русский](i18n/README.ru.md) · [العربية](i18n/README.ar.md) · [हिन्दी](i18n/README.hi.md) · [日本語](i18n/README.ja.md) · [한국어](i18n/README.ko.md) · [中文](i18n/README.zh-CN.md)
 
-**Sovereign transport. Sealed UDP frames with HMAC, AEAD and acknowledgements — one native core, six SDK wrappers. No third-party broker, no cloud dependency, no telemetry.**
+**Sovereign transport. Sealed UDP frames with HMAC, AEAD and acknowledgements — one native core, seven SDK wrappers. No third-party broker, no cloud dependency, no telemetry.**
 
 [![License](https://img.shields.io/badge/license-BUSL--1.1-blue.svg)](LICENSE)
 [![PyPI](https://img.shields.io/pypi/v/b4n1-net.svg)](https://pypi.org/project/b4n1-net/)
@@ -28,18 +28,19 @@
 
 ---
 
-## 📦 Installation — 6 registries, 1 core
+## 📦 Installation — 7 registries, 1 core
 
 | Registry | Language | Package | Command |
 |----------|----------|---------|---------|
-| **PyPI** | Python 3.10+ | `b4n1-net` | `pip install b4n1-net` |
+| **PyPI** | Python 3.8+ | `b4n1-net` | `pip install b4n1-net` |
 | **npm** | Node.js | `b4n1-net` | `npm install b4n1-net` |
 | **NuGet** | .NET / C# | `b4n1.net` | `dotnet add package b4n1.net` |
 | **RubyGems** | Ruby | `b4n1-net` | `gem install b4n1-net` |
 | **Packagist** | PHP 8.1+ | `b4n1/b4n1-net` | `composer require b4n1/b4n1-net` |
 | **Go** | Go 1.21+ | `b4n1-net/sdks/go` | `go get github.com/B4N1-com/b4n1-net/sdks/go` |
+| **Maven Central** | Java 11+ | `com.b4n1:b4n1-net` | `implementation 'com.b4n1:b4n1-net:0.4.6'` (0.4.11 pending there) |
 
-All six packages use the **same native core** (pre-compiled, no compiler needed). The SDKs are thin wrappers that spawn the binary downloaded from the GitHub release on first use and verified against its `SHA256SUMS`.
+All seven packages use the **same native core** (pre-compiled, no compiler needed). The SDKs are thin wrappers that spawn the binary downloaded from the GitHub release on first use and verified against its `SHA256SUMS`.
 
 ---
 
@@ -102,9 +103,9 @@ export B4N1NET_BIN_PATH=/path/to/b4n1net-linux-amd64
 
 | Platform | Architectures |
 |----------|---------------|
-| **Linux** | x86_64 |
-
-Pre-compiled binaries for additional platforms (macOS, Windows) are tracked as a follow-up.
+| **Linux** | x86_64, arm64, x86 |
+| **macOS** | x86_64, arm64 |
+| **Windows** | x86_64, x86 |
 
 ---
 
