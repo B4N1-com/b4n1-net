@@ -1,8 +1,15 @@
 # Release history — b4n1-net
 
-The current release is **0.4.12**. Every language package on every channel
+The current release is **0.4.13**. Every language package on every channel
 carries the same version and downloads the prebuilt engine for its platform on
 first use, so nothing is compiled on the client machine.
+
+## 0.4.13 — 2026-12-28
+
+- Hybrid post-quantum handshake in the library: ML-KEM-768 (FIPS 203) plus
+  X25519, with an X25519-only fallback on its own domain.
+- Session keys are erased on drop and never printed by `Debug`.
+- Engine binaries refreshed for all seven platforms; wrappers aligned to 0.4.13.
 
 ## 0.4.12 — 2026-12-28
 

@@ -57,3 +57,22 @@ this on your machine instead of quoting a number.
 The receiver owns the credit: it grants bytes, the sender reserves them before
 transmitting, and an ACK releases them. Over-sending fails with an explicit
 backpressure error rather than queueing without bound.
+
+## Handshake (library API)
+
+`b4n1_net::handshake` adds a hybrid post-quantum key exchange (ML-KEM-768 +
+X25519, in the style of TLS 1.3 `X25519MLKEM768`) for callers that do not
+share a pre-shared secret:
+
+- The initiator encapsulates to the responder's ML-KEM key and sends a
+  1 120-byte message (1 088 B ciphertext + 32 B ephemeral X25519 public key).
+  The responder public key is 1 216 bytes. Both fit one datagram under a
+  1 500-byte MTU.
+- Both sides derive the session key as SHA-256 over a domain separator, the
+  ML-KEM shared secret and the X25519 DH output. Breaking one primitive is
+  not enough.
+- `classic_key` keeps an X25519-only fallback with its own domain separator,
+  so a classic key can never equal a hybrid one.
+- `SessionKey` is zeroized on drop and its `Debug` prints `<redacted>`.
+- Deterministic entry points (seeds in) make the handshake testable and let a
+  station rebuild its identity from stored seeds.
