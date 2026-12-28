@@ -1,8 +1,16 @@
 # Release history — b4n1-net
 
-The current release is **0.4.13**. Every language package on every channel
+The current release is **0.4.14**. Every language package on every channel
 carries the same version and downloads the prebuilt engine for its platform on
 first use, so nothing is compiled on the client machine.
+
+## 0.4.14 — 2026-12-28
+
+- Sealed sessions: `SealedSession` bridges the hybrid handshake's shared key to
+  the frame AEAD (ChaCha20-Poly1305), with monotonic send/receive counters
+  that advance only after a successful AEAD call (replay-safe, no burned
+  counters on failure).
+- Engine binaries refreshed for all seven platforms; wrappers aligned to 0.4.14.
 
 ## 0.4.13 — 2026-12-28
 
