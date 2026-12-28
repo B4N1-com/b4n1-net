@@ -1,10 +1,10 @@
 {
   "version": "1.0",
-  "project_hash": "126c783a0cdd0b0a1df5685674fe398f8f480a9696ba96d3e4f568636cd5052f",
+  "project_hash": "313f1c3a599e15d0023066a413a7c5e7b4b86ffd52aab16cdf475724eebe68db",
   "identity_hash": "b4n1",
   "device_dna": "local-dev",
-  "timestamp_utc": 1798488759,
+  "timestamp_utc": 1798496502,
   "calendar_url": "https://alice.btc.calendar.opentimestamps.org",
-  "ots_receipt_b64": "AE9wZW5UaW1lc3RhbXBzAABQcm9vZgC/ieLohOiSlAEIEmx4OgzdCwod9WhWdP45j49ICpaWupbT5PVoY2zVBS/wCNBu0fwos+kPCPAQxBAvJ2QQqCtsjY+dZy9QjAjxIFzG5KpQpDw4FowRfdCMfmC1FppZgUoe9LS8meP43buhCPAgXKAKY767UWsTzcX2jqOp5+1murCiMbghjTFutKX/CX0I8CButBoQEBXDCs1RoSEGu+NNIx2rzPwBQDDmDbEFbV2G9gjxBGsywrfwCNy+wp5Qh9UtAIPf4w0u+QyOLi1odHRwczovL2FsaWNlLmJ0Yy5jYWxlbmRhci5vcGVudGltZXN0YW1wcy5vcmc=",
+  "ots_receipt_b64": "AE9wZW5UaW1lc3RhbXBzAABQcm9vZgC/ieLohOiSlAEIMT8cOlmeFdACMGakE6fF57S4b/1SqrFs30dXJO6+aNvwCNkNFz0DR0UpCPAQn1W26glDJh3oeweMqgWn+QjwINA4P/DWf3tjHolHEmNihmqujfjUov1ZVNcOqgJ5e9WcCPEg0TBixO6ZedqqgKs2Y3ObvTJTFka2tHdollTRsYolWLoI8QRrMuD28AjDkC/lndDzpQCD3+MNLvkMji4taHR0cHM6Ly9hbGljZS5idGMuY2FsZW5kYXIub3BlbnRpbWVzdGFtcHMub3Jn",
   "status": "CalendarPending"
 }
