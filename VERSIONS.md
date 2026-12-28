@@ -1,8 +1,13 @@
 # Release history — b4n1-net
 
-The current release is **0.4.14**. Every language package on every channel
+The current release is **0.4.15**. Every language package on every channel
 carries the same version and downloads the prebuilt engine for its platform on
 first use, so nothing is compiled on the client machine.
+
+## 0.4.15 — 2026-12-28
+
+- Frame-level handshake helpers: `propose_frame`/`parse_propose`/`accept_frame`/`parse_accept` plus `establish_initiator`/`establish_responder` lift the hybrid handshake onto `BinaryFrame`s and turn the result into a `SealedSession` in one step.
+- Engine binaries refreshed for all seven platforms; wrappers aligned to 0.4.15.
 
 ## 0.4.14 — 2026-12-28
 
