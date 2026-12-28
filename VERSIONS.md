@@ -1,8 +1,13 @@
 # Release history — b4n1-net
 
-The current release is **0.4.15**. Every language package on every channel
+The current release is **0.4.16**. Every language package on every channel
 carries the same version and downloads the prebuilt engine for its platform on
 first use, so nothing is compiled on the client machine.
+
+## 0.4.16 — 2026-12-28
+
+- `ProtocolState` now carries an optional `SealedSession` (`from_sealed` constructor, `seal_frame`/`unseal_frame`/`has_sealed`), connecting the handshake result to frame-level encryption in one step.
+- Engine binaries refreshed for all seven platforms; wrappers aligned to 0.4.16.
 
 ## 0.4.15 — 2026-12-28
 
