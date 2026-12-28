@@ -1,8 +1,14 @@
 # Release history — b4n1-net
 
-The current release is **0.4.11**. Every language package on every channel
+The current release is **0.4.12**. Every language package on every channel
 carries the same version and downloads the prebuilt engine for its platform on
 first use, so nothing is compiled on the client machine.
+
+## 0.4.12 — 2026-12-28
+
+- Expanded WSS and QUIC transport coverage (handshake failures, empty-key bind,
+  oversized payloads, accept/flush edge cases).
+- Engine binaries refreshed for all seven platforms; wrappers aligned to 0.4.12.
 
 ## 0.4.11 — 2026-12-26
 
