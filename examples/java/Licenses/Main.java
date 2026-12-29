@@ -1,5 +1,5 @@
 import com.b4n1.net.NetClient;
-public final class Licenses {
+public final class Main {
     public static void main(String[] args) throws Exception {
         NetClient client = new NetClient();
         String l = client.licenses().trim();

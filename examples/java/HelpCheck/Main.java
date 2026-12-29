@@ -1,10 +1,10 @@
 import com.b4n1.net.NetClient;
-public final class Help {
+public final class Main {
     public static void main(String[] args) throws Exception {
         NetClient client = new NetClient();
         String h = client.help().trim();
-        System.out.println(h.substring(0, Math.min(300, h.length())));
-        if (h.isEmpty()) throw new IllegalStateException("empty help");
+        if (!h.contains("b4n1") && !h.contains("version")) throw new IllegalStateException("help missing expected content");
+        System.out.println("help ok, length=" + h.length());
         System.out.println("OK");
     }
 }

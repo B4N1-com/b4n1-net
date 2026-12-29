@@ -1,5 +1,5 @@
 import com.b4n1.net.NetClient;
-public final class DocsList {
+public final class Main {
     public static void main(String[] args) throws Exception {
         NetClient client = new NetClient();
         String d = client.docs("").trim();
