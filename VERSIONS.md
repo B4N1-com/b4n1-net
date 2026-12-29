@@ -35,7 +35,7 @@ first use, so nothing is compiled on the client machine.
   oversized payloads, accept/flush edge cases).
 - Engine binaries refreshed for all seven platforms; wrappers aligned to 0.4.12.
 
-## 0.4.11 — 2026-12-26
+## 0.4.8 — 2026-12-26
 
 - Engine binaries for all supported platforms are now published as single
   self-contained files (no plugin folders beside them).
@@ -53,9 +53,9 @@ first use, so nothing is compiled on the client machine.
 - Complete SDK version bump across the seven language packages (the C# package
   had been left behind).
 
-## 0.4.6 — 2026-12-01
+## 0.4.8 — 2026-12-01
 
-- Linux binaries rebuilt for 0.4.6 so the packaged engine matches the release.
+- Linux binaries rebuilt for 0.4.8 so the packaged engine matches the release.
 
 ## 0.4.5 — 2026-11-18
 

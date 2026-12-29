@@ -38,7 +38,7 @@
 | **RubyGems** | Ruby | `b4n1-net` | `gem install b4n1-net` |
 | **Packagist** | PHP 8.1+ | `b4n1/b4n1-net` | `composer require b4n1/b4n1-net` |
 | **Go** | Go 1.21+ | `b4n1-net/sdks/go` | `go get github.com/B4N1-com/b4n1-net/sdks/go` |
-| **Maven 中央** | Java 11+ | `com.b4n1:b4n1-net` | `implementation 'com.b4n1:b4n1-net:0.4.6'` （0.4.11 待定） |
+| **Maven 中央** | Java 11+ | `com.b4n1:b4n1-net` | `implementation 'com.b4n1:b4n1-net:0.4.8'` （0.4.8 待定） |
 
 所有七个软件包都使用**相同的本机核心**（预编译，无需编译器）。 SDK 是薄包装器，生成从下载的二进制文件 GitHub 首次使用时发布并根据其进行验证 `SHA256SUMS`。
 

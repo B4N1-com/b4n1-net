@@ -38,7 +38,7 @@
 | **RubyGems** | Ruby | `b4n1-net` | `gem install b4n1-net` |
 | **Packagist** | PHP 8.1+ | `b4n1/b4n1-net` | `composer require b4n1/b4n1-net` |
 | **Go** | Go 1.21+ | `b4n1-net/sdks/go` | `go get github.com/B4N1-com/b4n1-net/sdks/go` |
-| **Maven 中央** | Java 11+ | `com.b4n1:b4n1-net` | `implementation 'com.b4n1:b4n1-net:0.4.6'` (0.4.11 保留中) |
+| **Maven 中央** | Java 11+ | `com.b4n1:b4n1-net` | `implementation 'com.b4n1:b4n1-net:0.4.8'` (0.4.8 保留中) |
 
 7 つのパッケージはすべて **同じネイティブ コア** (事前にコンパイルされており、コンパイラーは必要ありません) を使用します。 SDK は、からダウンロードされたバイナリを生成する薄いラッパーです。 GitHub 最初の使用時にリリースされ、その `SHA256SUMS`。
 
