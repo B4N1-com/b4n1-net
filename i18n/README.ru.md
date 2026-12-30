@@ -38,7 +38,7 @@
 | **RubyGems** | Ruby | `b4n1-net` | `gem install b4n1-net` |
 | **Packagist** | PHP 8.1+ | `b4n1/b4n1-net` | `composer require b4n1/b4n1-net` |
 | **Go** | Go 1.21+ | `b4n1-net/sdks/go` | `go get github.com/B4N1-com/b4n1-net/sdks/go` |
-| **Maven Центральный** | Java 11+ | `com.b4n1:b4n1-net` | `implementation 'com.b4n1:b4n1-net:0.4.8'` (там ожидается версия 0.4.8) |
+| **Maven Центральный** | Java 11+ | `com.b4n1:b4n1-net` | `implementation 'com.b4n1:b4n1-net:0.4.16'` (там ожидается версия 0.4.16) |
 
 Все семь пакетов используют **одно и то же собственное ядро** (предварительно скомпилированное, компилятор не требуется). SDK представляют собой тонкие оболочки, которые порождают двоичный файл, загруженный с  GitHub выпущен при первом использовании и проверен на соответствие `SHA256SUMS`.
 

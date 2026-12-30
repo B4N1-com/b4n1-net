@@ -38,7 +38,7 @@
 | **RubyGems** | Ruby | `b4n1-net` | `gem install b4n1-net` |
 | **Packagist** | PHP 8.1+ | `b4n1/b4n1-net` | `composer require b4n1/b4n1-net` |
 | **Go** | Go 1.21+ | `b4n1-net/sdks/go` | `go get github.com/B4N1-com/b4n1-net/sdks/go` |
-| **Maven 본부** | Java 11세 이상 | `com.b4n1:b4n1-net` | `implementation 'com.b4n1:b4n1-net:0.4.8'` (0.4.8 보류 중) |
+| **Maven 본부** | Java 11세 이상 | `com.b4n1:b4n1-net` | `implementation 'com.b4n1:b4n1-net:0.4.16'` (0.4.16 보류 중) |
 
 7개 패키지 모두 **동일한 기본 코어**를 사용합니다(사전 컴파일되어 컴파일러가 필요하지 않음). SDK는 SDK에서 다운로드한 바이너리를 생성하는 씬 래퍼입니다. GitHub 처음 사용할 때 릴리스되고 그에 대해 검증되었습니다. `SHA256SUMS`.
 

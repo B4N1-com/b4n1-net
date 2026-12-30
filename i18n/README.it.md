@@ -38,7 +38,7 @@
 | **RubyGems** | Ruby | `b4n1-net` | `gem install b4n1-net` |
 | **Packagist** | PHP 8.1+ | `b4n1/b4n1-net` | `composer require b4n1/b4n1-net` |
 | **Go** | Go 1.21+ | `b4n1-net/sdks/go` | `go get github.com/B4N1-com/b4n1-net/sdks/go` |
-| **Maven Centrale** | Java 11+ | `com.b4n1:b4n1-net` | `implementation 'com.b4n1:b4n1-net:0.4.8'` (0.4.8 in sospeso lì) |
+| **Maven Centrale** | Java 11+ | `com.b4n1:b4n1-net` | `implementation 'com.b4n1:b4n1-net:0.4.16'` (0.4.16 in sospeso lì) |
 
 Tutti e sette i pacchetti utilizzano lo **stesso core nativo** (precompilato, non è necessario alcun compilatore). Gli SDK sono wrapper sottili che generano il file binario scaricato dal file GitHub rilasciato al primo utilizzo e verificato rispetto al suo `SHA256SUMS`.
 

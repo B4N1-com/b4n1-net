@@ -38,7 +38,7 @@
 | **RubyGems** | Ruby | `b4n1-net` | `gem install b4n1-net` |
 | **Packagist** | PHP 8.1+ | `b4n1/b4n1-net` | `composer require b4n1/b4n1-net` |
 | **Go** | Go 1.21+ | `b4n1-net/sdks/go` | `go get github.com/B4N1-com/b4n1-net/sdks/go` |
-| **Maven सेंट्रल** | Java 11+ | `com.b4n1:b4n1-net` | `implementation 'com.b4n1:b4n1-net:0.4.8'` (0.4.8 वहां लंबित है) |
+| **Maven सेंट्रल** | Java 11+ | `com.b4n1:b4n1-net` | `implementation 'com.b4n1:b4n1-net:0.4.16'` (0.4.16 वहां लंबित है) |
 
 सभी सात पैकेज **समान मूल कोर** (पूर्व-संकलित, किसी कंपाइलर की आवश्यकता नहीं) का उपयोग करते हैं। एसडीके पतले रैपर होते हैं जो डाउनलोड की गई बाइनरी को उत्पन्न करते हैं  GitHub पहले उपयोग पर जारी करें और इसके विरुद्ध सत्यापित करें `SHA256SUMS`.
 
